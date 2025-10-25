@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: shortylink
+  labels:
+    name: shortylink
+    app: url-shortener
